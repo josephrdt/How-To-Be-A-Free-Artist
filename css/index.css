@@ -1,0 +1,248 @@
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: url(../assets/mobile/background.jpeg);
+  color: #fff;
+}
+
+
+.poster-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.poster {
+  position: relative;
+  width: 813px;   
+  height: 768px;
+  background-image: url("../assets/index/background.jpg");
+  background-size: cover;
+  background-position: center;
+  border: 8px solid #000;
+  overflow: hidden;
+}
+
+
+.poster a img,
+.poster img {
+  display: block;
+  width: 100%;
+}
+
+
+
+
+.link-header {
+  position: absolute;
+  top: 18px;
+  left: 80px;
+  width: 650px;
+  pointer-events: none;
+}
+
+
+.link-oldtech {
+  position: absolute;
+  top: 110px;
+  left: 70px;
+  width: 210px;
+}
+
+
+.link-torrent {
+  position: absolute;
+  top: 220px;
+  left: 30px;
+  width: 250px;
+  z-index: 10;
+}
+
+
+.torrent-background{
+    position: absolute;
+    top: 170px;
+    left: 20px;
+    width: 300px;
+    z-index: 2;
+}
+
+
+.link-share {
+  position: absolute;
+  top: 270px;
+  left: 10px;
+  width: 350px;
+  z-index: 11;
+}
+
+
+.link-free-tools {
+  position: absolute;
+  bottom: 100px;
+  left: 80px;
+  width: 300px;
+  z-index: 12;
+}
+
+
+.link-inspo {
+  position: absolute;
+  top: 150px;
+  right: 20px;
+  width: 180px;
+  z-index: 2;
+}
+
+
+.link-anon {
+  position: absolute;
+  bottom: 15px;
+  right: 30px;
+  width: 200px;
+  z-index: 3;
+}
+
+
+.camera-overlay {
+  position: absolute;
+  top: 270px;
+  left: 260px;
+  width: 300px !important;
+  z-index: 0;
+}
+
+
+.footer-text {
+  position: absolute;
+  bottom: 20px;
+  left: 50px;
+}
+
+
+.poster a:hover {
+  transform: scale(1.03);
+  transition: transform 0.15s ease-out;
+}
+
+
+@media screen and (max-width: 480px) {
+
+  
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+
+  
+  .poster-wrapper {
+    width: 100vw;
+    min-height: 100vh;
+    display: block;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 12px;
+    box-sizing: border-box;
+    margin: 0;
+    background: none;
+  }
+
+  
+  .poster {
+    position: static;
+    left: auto;
+    top: auto;
+    transform: none; 
+    max-width: 320px;
+
+    width: 100vw;              
+    height: auto;              
+    border: none;              
+    margin: 0 auto;
+    margin-top: 12px;
+    background-image: none;    
+  }
+
+  
+  .link-header,
+  .link-oldtech,
+  .link-torrent,
+  .torrent-background,
+  .link-share,
+  .link-free-tools,
+  .link-inspo,
+  .link-anon,
+  .link-camera,
+  .footer-text {
+    position: static;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    margin: 0 auto;
+  }
+
+  .link-oldtech{
+    max-width: 70%;
+    margin-top: 30px;
+  }
+  .link-torrent img{
+    margin-top: 20px;
+    z-index: 10;
+  }
+  .torrent-background{
+    display: none;
+  }
+  .link-share{
+    max-width: 200px;
+  }
+  .link-free-tools{
+    max-width: 400px;
+    margin-top: 15px;
+  }
+  .link-inspo{
+    max-width: 230px;
+    margin-top: 20px;
+  }
+  .link-anon{
+    max-width: 230px;
+    margin-top: 15px;
+  }
+
+  .footer-text{
+    margin-top: 20px;
+  }
+
+
+  
+  .poster img,
+  .poster a img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  
+  .camera-overlay {
+    width: 75% !important;
+    margin: 8px auto 0;
+    position: static;
+  }
+
+  
+  .poster a:hover {
+    transform: scale(1.01);
+  }
+}

@@ -1,0 +1,164 @@
+body.subpage-inspo {
+  background: radial-gradient(circle at top, #9ca3af 0, #020617 55%, #000 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+
+.subpage-wrapper-inspo {
+  position: relative;
+  width: 813px;              
+  border: 10px solid #000;
+  overflow: hidden;
+  background: #111827 url(../assets/inspo/2background.jpeg) center/cover no-repeat;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+
+main {
+  font-family: "Cabin Sketch", sans-serif;
+}
+
+
+.subpage-inspo .subpage-header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 16px;
+  z-index: 5;
+}
+
+
+.subpage-inspo .home-link img {
+  position: absolute;
+  max-width: 640px;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 6px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+
+.inspo-title {
+  position: absolute;
+  top: 40px;
+  right: -60px;
+  transform: rotate(6deg);
+  z-index: 6;
+}
+
+.inspo-title img {
+  max-width: 230px;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.7));
+}
+
+
+.sub-content-wrapper {
+  position: relative;
+  z-index: 2;
+  margin-top: 10px;             
+  padding: 26px 46px 40px;
+  color: #f9fafb;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.7);
+  overflow-y: auto;              
+  scrollbar-width: thin;
+}
+
+.sub-content-wrapper::-webkit-scrollbar {
+  width: 8px;
+}
+.sub-content-wrapper::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.8);
+}
+.sub-content-wrapper::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.8);
+}
+
+
+.sub-content-wrapper p:first-of-type {
+  max-width: 560px;
+  margin: 0 auto 1.3rem;
+  text-align: center;
+  font-size: 1.2rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+
+.sub-content-wrapper p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+
+.sub-content-wrapper h3 {
+  margin: 1.2rem 0 0.5rem;
+  font-size: 1.25rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #facc15;
+  text-shadow:
+    0 0 4px rgba(0, 0, 0, 0.9),
+    0 0 10px rgba(0, 0, 0, 0.9);
+  border-bottom: 2px dashed rgba(250, 204, 21, 0.65);
+  display: inline-block;
+  padding-bottom: 3px;
+}
+
+
+.sub-content-wrapper a {
+  color: #bfdbfe;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(191, 219, 254, 0.9);
+  font-weight: 700;
+}
+
+.sub-content-wrapper a:hover {
+  border-bottom-style: solid;
+  text-shadow: 0 0 6px rgba(191, 219, 254, 0.9);
+}
+
+
+.sub-content-grid {
+  margin-top: 16px;
+}
+
+@media screen and (max-width: 480px) {
+  body.subpage-inspo {
+    min-height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  .subpage-wrapper-inspo {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    height: auto;
+    margin: 0 auto;
+    border-width: 6px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .sub-content-wrapper {
+    position: static;
+    margin-top: 10px;
+    padding: 16px 14px 22px;
+    max-height: none;
+    height: auto;
+    overflow: visible;
+  }
+
+  .sub-content-wrapper p:first-of-type {
+    max-width: none;
+    margin: 0 0 0.8rem;
+  }
+}

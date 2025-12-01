@@ -1,0 +1,207 @@
+
+
+body.subpage-camera {
+  background: linear-gradient(135deg, rgba(220, 38, 38, 0.65), transparent 55%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #fff;
+}
+
+.subpage-wrapper-camera {
+  position: relative;
+  width: 813px;           
+  height: 100vh;             
+  border: 10px solid #000;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(220, 38, 38, 0.65), transparent 55%),
+    #020617 url(../assets/camera/background.jpeg) center/cover no-repeat;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.subpage-camera .subpage-header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 16px;
+  z-index: 5;
+}
+
+.subpage-camera .home-link img {
+  position: absolute;
+  max-width: 640px;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 6px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+.internet-anynomous {
+  position: absolute;
+  top: 40px;
+  right: -60px;
+  transform: rotate(6deg);
+  z-index: 6;
+}
+
+
+.sub-content-wrapper {
+  position: absolute;
+  top: 190px;  
+  left: 32px;
+  right: 32px;
+  bottom: 28px;
+  padding: 0;
+  color: #e5e7eb;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.7);
+}
+
+
+.camera-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 2fr;
+  gap: 18px;
+  width: 100%;
+  height: 100%;
+  align-items: stretch;
+}
+
+.camera-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.camera-title {
+  font-size: 2.6rem;
+  line-height: 0.95;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.camera-title::before {
+  content: "";
+  position: absolute;
+  inset: -8px -18px -12px -22px;
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(248, 250, 252, 0.15),
+      rgba(248, 250, 252, 0.15) 4px,
+      transparent 4px,
+      transparent 8px
+    );
+  mix-blend-mode: screen;
+  border: 2px solid rgba(220, 38, 38, 0.8);
+  transform: rotate(-2deg);
+  z-index: -1;
+}
+
+.camera-tagline {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: #ffffff;
+  text-shadow: 10 10 10px rgb(255, 255, 255);
+  background: rgba(0,0,0,0.05);
+  backdrop-filter: blur(0.9px);
+  width: 1000;
+}
+
+.camera-collage {
+  position: relative;
+  height: 100%;
+}
+
+.camera-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: minmax(0, 1fr);
+  gap: 12px;
+  width: 100%;
+  height: 100%;
+}
+
+
+.camera-gallery img {
+  width:80%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 3px solid #000;
+  background: #020617;
+  box-shadow:
+    0 12px 24px rgba(0, 0, 0, 0.7),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+  transform: rotate(calc(var(--tilt, 0deg)));
+  transition: transform 0.18s ease-out, box-shadow 0.18s ease-out, filter 0.18s ease-out;
+  filter: grayscale(30%) contrast(1.1);
+}
+
+
+.camera-gallery img:nth-of-type(1) { --tilt: -4deg; }
+.camera-gallery img:nth-of-type(2) { --tilt:  3deg; }
+.camera-gallery img:nth-of-type(3) { --tilt: -2deg; }
+.camera-gallery img:nth-of-type(4) { --tilt:  4deg; }
+
+
+.camera-gallery img:hover {
+  transform: scale(1.03) rotate(0deg);
+  box-shadow:
+    0 18px 32px rgba(0, 0, 0, 0.85),
+    0 0 0 1px rgba(249, 250, 251, 0.9);
+  filter: grayscale(0) contrast(1.3);
+}
+
+@media screen and (max-width: 480px) {
+  body.subpage-camera {
+    min-height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  .subpage-wrapper-camera {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 100vh;
+    margin: 0 auto;
+    border-width: 6px;
+  }
+
+  .sub-content-wrapper {
+    position: static;
+    top: auto;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    padding: 16px 14px 22px;
+    height: auto;
+  }
+
+  .camera-title{
+    margin-top: 80px;
+  }
+
+  
+  .camera-layout {
+    display: block;
+  }
+
+  .camera-gallery {
+    margin-top: 16px;
+    justify-content: center;
+  }
+
+  .camera-gallery img {
+    width: 100%;
+    max-width: 260px;
+    margin: 8px auto;
+  }
+}

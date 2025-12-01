@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Torrent</title>
+  <meta name="description" content="Guide on how to be a free artist">
+  <meta property="og:title" content="How To Be Free Artist">
+  <meta property="og:description" content="Guide on how to be a free artist">
+  <meta name="author" content="Joseph Redouté">
+  <meta name="copyright" content="© Redouté Joseph, cart 211, fall 2025">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/torrent.css" />
+  <link rel="stylesheet" href="css/global.css" />
+</head>
+<body class="subpage-torrent">
+    <div class="subpage-wrapper-torrent">
+    <header class="subpage-header">
+      <a href="index.html" class="home-link">
+        <img src="assets/index/header.jpg" alt="How to Be a Free Artist" />
+    </a>
+    <div class="torrent-title">
+    <img src="assets/index/torrent.png" alt="Torrent Logo" class="logo"/>
+    <img src="assets/index/torrent-background.png" alt="Torrent Logo background" class="background"/>
+    </div>
+    </header>
+  <main class="sub-content-wrapper">
+    <img src="assets/torrent/emule.svg" alt="emule logo" class="emule"/>
+
+
+     
+    <h3>Why should you use torrents ?</h3>
+    <div class="why">
+    <p>1.Because it's cool 2.because it's free 3. Because where trying to be cool free artists, please try to stay focused</p>
+    <p>But mainly it represents a free, open internet that is free from by large corporations collecting our behavior for profit.
+Instead of surveillance-driven platforms deciding what we see and do, torrents lets the community control the flow of information.</p>
+    </div>
+    
+    <p>Torrents uses a Peer-2-Peer (P2P) process that allows users to transfer a file directly from a computer to another without the need of a central server</p>
+    <h4>Now How do we do the thing ?</h4>
+    <div class="steps">
+    <p>Step 1. You will need a torrent client, my client of choice is <a href="https://www.bittorrent.com/downloads/complete/classic" target="_blank">Bittorrent</a> for Windows and <a href="https://github.com/transmission/transmission/releases/download/4.0.6/Transmission-4.0.6.dmg" target="_blank">Transmission</a> for MacOS.</p>
+    <p>Step 2. You will have to find a the torrent address of your desired file</p>
+    <p>Step 3. Download the file through the torrent client.</p>
+    </div>
+    <div class="thanks">
+    <p>I will now take a personal time to thank all the wonderful contributors of this like-magic platform. I will also give a special thank to my dad who introduced me to torrents when I was 10 years old. Merci Papa.</p>
+    </div>
+    
+    <div class="sub-content-grid">
+    </div>
+
+
+    <div class="card">
+    <p>Love to Torrent Contributors</p>
+    <div class="button-wrapper" id="buttonWrapper">
+      <button class="thank-button" id="thankButton">
+        Thank you!
+      </button>
+    </div>
+  </div>
+
+  </main>
+  </div>
+
+  <script>
+    const button = document.getElementById('thankButton');
+    const wrapper = document.getElementById('buttonWrapper');
+
+    button.addEventListener('click', () => {
+      
+      const heart = document.createElement('span');
+      heart.classList.add('heart');
+      heart.textContent = '❤';
+
+      
+      const offset = (Math.random() - 0.5) * 60; // from -30px to 30px
+      heart.style.left = 50 + offset + '%';
+      heart.style.bottom = '0px';
+
+      wrapper.appendChild(heart);
+
+      
+      heart.addEventListener('animationend', () => {
+        heart.remove();
+      });
+    });
+  </script>
+</body>
+</html>

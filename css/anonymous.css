@@ -1,0 +1,200 @@
+
+
+body.subpage-anonymous {
+  background: radial-gradient(circle at top, #020617 0, #020617 50%, #000 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #fff;
+}
+
+
+.subpage-wrapper-anonymous {
+  position: relative;
+  width: 813px;             
+  border: 10px solid #000;
+  overflow: hidden;
+  background: #020617 url(../assets/anonymous/background.jpg) center/cover no-repeat;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+
+.subpage-anonymous .subpage-header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 16px;
+}
+
+.subpage-anonymous .home-link img {
+  position: absolute;
+  max-width: 640px;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 6px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+
+.internet-anynomous {
+  position: absolute;
+  top: 40px;
+  right: 100px;
+  transform: rotate(6deg);
+  z-index:20;
+  max-width: 100px;
+}
+
+.internet-anynomous img {
+  max-width: 260px;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.7));
+}
+
+
+.sub-content-wrapper {
+  position: relative;
+  z-index: 10;
+  margin-top: 10px;              
+  padding: 26px 46px 40px;
+  color: #e5e7eb;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.7);
+  overflow-y: auto;               /* scroll if taller than 1080 */
+  scrollbar-width: thin;
+}
+
+.sub-content-wrapper::-webkit-scrollbar {
+  width: 8px;
+}
+.sub-content-wrapper::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.8);
+}
+.sub-content-wrapper::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.8);
+}
+
+
+.anon-intro p:first-of-type {
+  max-width: 300px;
+  margin: 0 auto 0.6rem;
+  text-align: center;
+  font-size: 1.2rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase
+}
+
+.anon-intro p:last-of-type {
+  max-width: 400px;
+  margin: 0 auto 1.4rem;
+  text-align: center;
+  font-size: 1.05rem;
+}
+
+
+.anon-stack {
+  margin-bottom: 1.5rem;
+}
+
+.anon-code-block {
+  background: radial-gradient(circle at top left, #22c55e 0, #16a34a 40%, #064e3b 100%);
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+  position: relative;
+}
+
+.anon-code-block::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 18px;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #fca5a5;
+  box-shadow:
+    14px 0 0 #facc15,
+    28px 0 0 #86efac;
+}
+
+.anon-code-block pre {
+  margin: 10px 0 0;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #e5fdf4;
+  white-space: pre;
+}
+
+
+.anon-steps {
+  margin-top: 0.5rem;
+}
+
+
+.anon-step {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 16px;
+  border: 2px solid rgba(31, 41, 55, 1);
+  padding: 14px 16px 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.55);
+}
+
+.anon-step h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.1rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #a5b4fc;
+}
+
+.anon-step p {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+.sub-content-grid {
+  margin-top: 16px;
+}
+
+@media screen and (max-width: 480px) {
+  body.subpage-anonymous {
+    min-height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  .subpage-wrapper-anonymous {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    height: auto;
+    margin: 0 auto;
+    border-width: 6px;
+  }
+
+  .sub-content-wrapper {
+    position: static;
+    margin-top: 70px;
+    padding: 16px 14px 22px;
+    max-height: none;
+    height: auto;
+    overflow: visible;
+  }
+
+  .anon-title {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .internet-anynomous{
+    display: none;
+  }
+}
